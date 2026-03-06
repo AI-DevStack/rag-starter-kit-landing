@@ -1,0 +1,7 @@
+# GitHub Sponsors / Funding configuration
+# See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+# Custom payment links for the RAG Starter Kit packages
+custom:
+  - "mailto:aidevstack.dev@gmail.com?subject=Purchase%20Basic%20Package%20-%20%24149"
+  - "mailto:aidevstack.dev@gmail.com?subject=Purchase%20Premium%20Package%20-%20%24299"
